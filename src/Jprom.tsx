@@ -15,7 +15,7 @@ function Jprom(){
             <Heading word="JProm Committee"></Heading>
             <div className="jprom-status">
                 <span className="jprom-status-badge">Applications Closed</span>
-                <p>Thank you to everyone who applied! First-round results will be released on <strong>{JPROM_RESULTS_DATE}</strong>.</p>
+                <p>Thank you to everyone who applied! First-round results were released on <strong>{JPROM_RESULTS_DATE}</strong>.</p>
                 <a className="jprom-status-link" target="_blank" href={JPROM_INFO_DOC_URL}>Committee Info Doc →</a>
             </div>
         </div>

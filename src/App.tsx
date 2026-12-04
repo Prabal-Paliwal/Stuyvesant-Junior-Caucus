@@ -9,10 +9,9 @@ import "./style.css"
 
 // Edit these to update the homepage "Upcoming" section.
 // featuredEvent is the single big event (college tour / speaker / theater).
-const featuredEvent = { date: 'Dec 12', title: 'College Tour: YaleXBrown', where: '' };
+const featuredEvent = { date: 'Sat, Dec 12', title: 'College Tour: YaleXBrown', where: '' };
 const upcomingEvents = [
-  { date: 'Nov 15', title: 'College Readiness Workshop', with: 'Columbia QSN' },
-  { date: 'Nov 21', title: 'Humanities Programs Workshop', with: 'Mr. Blumm' },
+  { date: 'Dec 16', title: 'Galileo', with: 'Broadway Show' },
 ];
 
 function App() {

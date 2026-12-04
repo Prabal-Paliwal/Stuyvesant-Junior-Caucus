@@ -12,6 +12,8 @@ const pastEvents = [
     { title: "Cornell x Bing", image: "" },
     { title: "Outsiders", image: "" },
     { title: "Dr. Ghatan", image: "/drghatan.jpg" },
+    { title: "Movie Night", image: "" },
+    { title: "Polaroids", image: "" },
 ];
 
 function Events(){
