@@ -4,7 +4,6 @@ import Squiggle from "./squiggle.tsx"
 import Heading from "./heading.tsx"
 import { Link } from 'react-router-dom';
 import Nav from "./Nav.tsx";
-import JpromBanner from "./JpromBanner.tsx";
 import "./style.css"
 
 const featuredEvent = { date: 'Sat, Dec 12', title: 'College Tour: YaleXBrown', where: '' };
