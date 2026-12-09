@@ -5,9 +5,6 @@ import Heading from "./heading.tsx"
 import Nav from "./Nav.tsx";
 import "./style.css"
 
-// Past events gallery. Add a real photo by dropping it in /public and
-// setting `image` to its path (e.g. "/cornellxbing.jpg"). Leave `image`
-// empty to show the "photos coming soon" placeholder.
 const pastEvents = [
     { title: "Cornell x Bing", image: "" },
     { title: "Outsiders", image: "" },

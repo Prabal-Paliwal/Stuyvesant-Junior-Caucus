@@ -17,6 +17,7 @@ function Resources(){
             <ResourceCard theme="dark" image="/septJrnl.png" title="September" link="http://canva.com/design/DAHTFC8ZWNU/XvR-CWwYgqQ8txaLt74-EQ/edit?utm_content=DAHTFC8ZWNU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton"></ResourceCard>
             <ResourceCard theme="dark" image="/octJrnl.png" title="October" link="https://drive.google.com/file/d/1k_qWQmwPFEjE2GCyqnA34UKyl3o_o844/view"></ResourceCard>
             <ResourceCard theme="dark" image="/novJrnl.png" title="November" link="https://drive.google.com/file/d/1HQH_4oSY-JO37jBl9gDGa4ttG82Fgrg0/view"></ResourceCard>
+            <ResourceCard theme="dark" image="/decJrnl.png" title="December" link="https://drive.google.com/file/d/1de2Bdr7nkxmhob4kbSOD9d_mexPkSy2X/view"></ResourceCard>
         </div>
         </div>
         <Squiggle></Squiggle>

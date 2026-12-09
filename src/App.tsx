@@ -7,11 +7,11 @@ import Nav from "./Nav.tsx";
 import JpromBanner from "./JpromBanner.tsx";
 import "./style.css"
 
-// Edit these to update the homepage "Upcoming" section.
-// featuredEvent is the single big event (college tour / speaker / theater).
 const featuredEvent = { date: 'Sat, Dec 12', title: 'College Tour: YaleXBrown', where: '' };
 const upcomingEvents = [
   { date: 'Dec 16', title: 'Galileo', with: 'Broadway Show' },
+  {date: 'Dec 19', title:'Junior Caucus Yale Alumni Workshop', with:'Zoom'},
+  { date: 'Dec 20', title: 'STEM Programs Workshop with Mr. Blumm', with: 'Zoom' }
 ];
 
 function App() {
@@ -19,7 +19,6 @@ function App() {
   <Nav></Nav>
   <Hero title="/hero_title.png" background_image="linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)), url('/school_background.png')"></Hero>
   <Squiggle></Squiggle>
-  <JpromBanner></JpromBanner>
   <div className="vision-container containers">
   <Heading word="Our Mission"></Heading>
   <div className="mission-card">
